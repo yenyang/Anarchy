@@ -90,7 +90,7 @@ namespace Anarchy.Bridge
 
             EntityCommandBuffer buffer = new EntityCommandBuffer(Allocator.Temp);
             SelectedInfoPanelTogglesSystem uiSystem = World.DefaultGameObjectInjectionWorld.GetOrCreateSystemManaged<SelectedInfoPanelTogglesSystem>();
-            for (int i = 0; i <= entities.Length; i++)
+            for (int i = 0; i < entities.Length; i++)
             {
                 if (uiSystem.CheckOverridable(entities[i]))
                 {
